@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# SQLite database files
+*.db
+*.sqlite3
+
+# pytest / test caches
+.pytest_cache/
+.coverage
+
+# Bob IDE / workspace metadata
+.bob/
+
+# Documentation folder (raw workshop docs)
+docs/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

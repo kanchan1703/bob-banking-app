@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Deposit — My Bank{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-5">
+
+    <div class="card shadow-sm">
+      <div class="card-header bg-white">
+        <h5 class="mb-0">Deposit Funds</h5>
+      </div>
+      <div class="card-body">
+
+        <form action="/deposit" method="POST" novalidate>
+          <div class="mb-3">
+            <label for="amount" class="form-label">Amount (£)</label>
+            <input
+              type="number"
+              class="form-control"
+              id="amount"
+              name="amount"
+              placeholder="0.00"
+              min="0.01"
+              step="0.01"
+              required
+            >
+          </div>
+
+          <div class="d-grid mb-3">
+            <button type="submit" class="btn btn-primary">Deposit</button>
+          </div>
+        </form>
+
+        <div class="text-center">
+          <a href="/dashboard" class="btn btn-outline-secondary btn-sm">Back to Dashboard</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+{% endblock %}
